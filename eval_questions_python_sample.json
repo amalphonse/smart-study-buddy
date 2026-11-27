@@ -1,0 +1,54 @@
+[
+  {
+    "question": "What does the pass statement do in Python?",
+    "expected_keywords": ["nothing", "placeholder", "holding the place"]
+  },
+  {
+    "question": "Is Python a case-sensitive language?",
+    "expected_keywords": ["case-sensitive", "case sensitive", "capitalization"]
+  },
+  {
+    "question": "How do you write a comment in Python?",
+    "expected_keywords": ["#"]
+  },
+  {
+    "question": "What type of value does the input function return?",
+    "expected_keywords": ["string", "str"]
+  },
+  {
+    "question": "What is the difference between an int and a float?",
+    "expected_keywords": ["decimal", "floating", "fraction", "real"]
+  },
+  {
+    "question": "What does print put between multiple arguments by default?",
+    "expected_keywords": ["space", "sep"]
+  },
+  {
+    "question": "Which operator performs integer (floor) division?",
+    "expected_keywords": ["//"]
+  },
+  {
+    "question": "How does a while loop decide whether to keep running?",
+    "expected_keywords": ["condition", "true"]
+  },
+  {
+    "question": "What is the difference between turtle.speed and turtle.delay?",
+    "expected_keywords": ["speed", "delay", "draw"]
+  },
+  {
+    "question": "What does a function that does not return anything return?",
+    "expected_keywords": ["None"]
+  },
+  {
+    "question": "What is the capital of France?",
+    "answerable": false
+  },
+  {
+    "question": "What is the airspeed velocity of an unladen swallow?",
+    "answerable": false
+  },
+  {
+    "question": "What is the derivative of x squared?",
+    "answerable": false
+  }
+]

@@ -1,0 +1,17 @@
+langchain>=1.0
+langchain-core
+langchain-classic
+langchain-community
+langchain-text-splitters
+langchain-openai
+langchain-pinecone
+langchain-huggingface
+pinecone
+openai
+pypdf
+python-dotenv
+
+# Pins needed for torch 2.2.x (last version for Intel Macs)
+numpy<2
+transformers<4.50
+sentence-transformers<4
